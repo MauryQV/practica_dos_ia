@@ -1,5 +1,6 @@
 README – Práctica 2: Clasificación de Contaminación Ambiental
-
+Link del repositorio: https://github.com/MauryQV/practica_dos_ia.git
+### Instalacion y ejecucion desde el punto 4
 ### 1. Descripción del Proyecto
 
 Este proyecto implementa un sistema de clasificación binaria para determinar si una imagen muestra un entorno limpio o contaminado.
@@ -15,7 +16,7 @@ El repositorio entregado incluye un modelo ya entrenado, así como el código co
 
 ### 2. Tecnologías utilizadas
 
--Python 3.10+
+-Python 3.10+, imprescindible para el proyecto, descargar desde : https://www.python.org/downloads/
 -scikit-learn
 -scikit-image
 -NumPy
@@ -137,3 +138,4 @@ Las rutas están configuradas de forma relativa, de modo que el proyecto funcion
 
 Práctica desarrollada para la asignatura de Inteligencia Artificial.
 A disposición de la docente para evaluación y reproducción del experimento.
+
