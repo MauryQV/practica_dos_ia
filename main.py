@@ -5,6 +5,7 @@ from src.preprocessing import extract_hog
 from src.train import train_knn
 from src.evaluate import evaluate
 from src.config import LOCAL_HOG
+from src.plots import plot_confusion_matrix
 
 import os
 
@@ -28,17 +29,21 @@ def main():
 
     model, X_test, y_test = train_knn(X, y)
 
-    acc, cm, f1 = evaluate(model, X_test, y_test)
+    acc, cm, precision, recall, f1 = evaluate(model, X_test, y_test)
 
     print("\nRESULTADOS")
     print("Accuracy:", acc)
+    print("Precision:", precision)
+    print("Recall:", recall)
+    print("F1-score:", f1)  
     print("Matriz de confusión:\n", cm)
-    print("F1-score:", f1)
     
-    
+    ruta_fig = os.path.join("data", "matriz_confusion.png")
+    plot_confusion_matrix(cm, ["limpio", "contaminado"], save_path=ruta_fig)
     ruta_modelo = os.path.join("data", "modelo_entrenado.pkl")
     joblib.dump(model, ruta_modelo)
     print(f"Modelo guardado exitosamente en: {ruta_modelo}")
+    
 
 if __name__ == "__main__":
     main()
