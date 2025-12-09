@@ -9,7 +9,7 @@ from src.config import LOCAL_HOG
 import os
 
 def main():
-    print("leyendo imágenes desde Google Drive...")
+    print("leyendo imagenes desde local...")
     rutas = load_image_paths()
 
     X, y = [], []

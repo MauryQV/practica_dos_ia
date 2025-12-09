@@ -1,7 +1,7 @@
 import os
 
 # Ruta a la carpeta de Drive
-DRIVE_DATASET = r"G:\Mi unidad\datasets_contaminacion"
+DRIVE_DATASET = os.path.join(".", "datasets_contaminacion")
 
 # Subcarpetas
 CATEGORIES = ["limpio", "contaminado"]
